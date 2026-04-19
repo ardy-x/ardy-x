@@ -10,7 +10,6 @@
 
 Soy **Ingeniero de Sistemas** especializado en arquitecturas de alta concurrencia, tiempo real y seguridad. Cuento con experiencia desarrollando soluciones de software críticas, abarcando desde el diseño de la base de datos hasta el despliegue en producción, con un enfoque estricto en el rendimiento, la estabilidad y la integridad de los datos.
 
-- 🎯 **Situación actual:** Abierto a nuevas oportunidades laborales para aportar en roles de ingeniería y desarrollo backend/full stack.
 - 💼 **Experiencia destacada:** En la DNTT, diseñé una plataforma de respuesta inmediata con **WebSockets**, optimicé backends para **alto tráfico** y fortalecí la **seguridad** mediante arquitecturas de autenticación híbrida (SSO / OAuth 2.0).
 
 ### 🛠️ Habilidades Adicionales
